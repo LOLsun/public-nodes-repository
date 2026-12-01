@@ -1,0 +1,90 @@
+{
+    "type": "custom_node",
+    "name": "Math Test",
+    "color": {
+        "r": 104,
+        "g": 255,
+        "b": 115
+    },
+    "nodes": [
+        {
+            "id": "8418d744-1c07-47c6-ac03-1a8e6c0287c8",
+            "type": "math",
+            "dimensions": {
+                "width": 267,
+                "height": 232
+            },
+            "computedPosition": {
+                "x": 50,
+                "y": 50,
+                "z": 0
+            },
+            "handleBounds": {
+                "source": [
+                    {
+                        "id": "output",
+                        "type": "source",
+                        "nodeId": "8418d744-1c07-47c6-ac03-1a8e6c0287c8",
+                        "position": "right",
+                        "x": 232.762451171875,
+                        "y": 46.79998779296875,
+                        "width": 16,
+                        "height": 16
+                    }
+                ],
+                "target": [
+                    {
+                        "id": "0",
+                        "type": "target",
+                        "nodeId": "8418d744-1c07-47c6-ac03-1a8e6c0287c8",
+                        "position": "left",
+                        "x": -7.20001220703125,
+                        "y": 126,
+                        "width": 16,
+                        "height": 16
+                    },
+                    {
+                        "id": "1",
+                        "type": "target",
+                        "nodeId": "8418d744-1c07-47c6-ac03-1a8e6c0287c8",
+                        "position": "left",
+                        "x": -7.20001220703125,
+                        "y": 169.20001220703125,
+                        "width": 16,
+                        "height": 16
+                    }
+                ]
+            },
+            "selected": false,
+            "dragging": false,
+            "resizing": false,
+            "initialized": false,
+            "isParent": false,
+            "position": {
+                "x": 50,
+                "y": 50
+            },
+            "data": {},
+            "events": {}
+        }
+    ],
+    "edges": [],
+    "collapsedNodes": {
+        "8418d744-1c07-47c6-ac03-1a8e6c0287c8": false
+    },
+    "nodesData": {
+        "8418d744-1c07-47c6-ac03-1a8e6c0287c8": {
+            "id": "8418d744-1c07-47c6-ac03-1a8e6c0287c8",
+            "type": "math",
+            "position": {
+                "x": 1668.6477573442671,
+                "y": 524.0135249825289
+            },
+            "operation": "add",
+            "values": [
+                0,
+                4
+            ]
+        }
+    }
+}

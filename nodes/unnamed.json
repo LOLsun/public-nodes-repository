@@ -1,0 +1,93 @@
+{
+    "type": "custom_node",
+    "name": "unnamed",
+    "color": {
+        "r": 104,
+        "g": 255,
+        "b": 115
+    },
+    "nodes": [
+        {
+            "id": "1075ba7e-77fb-4e75-ae26-ac110617cf96",
+            "position": {
+                "x": 194,
+                "y": 50
+            },
+            "type": "math"
+        },
+        {
+            "id": "dede85a9-53b6-4e4a-b6b6-52aa68577dc0",
+            "position": {
+                "x": -144,
+                "y": 50
+            },
+            "type": "group_input"
+        },
+        {
+            "id": "499dc033-83cd-4ebf-8367-3d130255443c",
+            "position": {
+                "x": -26,
+                "y": 338
+            },
+            "type": "group_input"
+        }
+    ],
+    "edges": [
+        {
+            "id": "dede85a9-53b6-4e4a-b6b6-52aa68577dc0.output->1075ba7e-77fb-4e75-ae26-ac110617cf96.0",
+            "source": "dede85a9-53b6-4e4a-b6b6-52aa68577dc0",
+            "target": "1075ba7e-77fb-4e75-ae26-ac110617cf96",
+            "sourceHandle": "output",
+            "targetHandle": "0"
+        },
+        {
+            "id": "499dc033-83cd-4ebf-8367-3d130255443c.output->1075ba7e-77fb-4e75-ae26-ac110617cf96.1",
+            "source": "499dc033-83cd-4ebf-8367-3d130255443c",
+            "target": "1075ba7e-77fb-4e75-ae26-ac110617cf96",
+            "sourceHandle": "output",
+            "targetHandle": "1"
+        }
+    ],
+    "collapsedNodes": {
+        "1075ba7e-77fb-4e75-ae26-ac110617cf96": false,
+        "dede85a9-53b6-4e4a-b6b6-52aa68577dc0": false,
+        "499dc033-83cd-4ebf-8367-3d130255443c": true
+    },
+    "nodesData": {
+        "1075ba7e-77fb-4e75-ae26-ac110617cf96": {
+            "id": "1075ba7e-77fb-4e75-ae26-ac110617cf96",
+            "type": "math",
+            "position": {
+                "x": 1099,
+                "y": 306.84375
+            },
+            "operation": "add",
+            "values": [
+                0,
+                0
+            ]
+        },
+        "dede85a9-53b6-4e4a-b6b6-52aa68577dc0": {
+            "id": "dede85a9-53b6-4e4a-b6b6-52aa68577dc0",
+            "type": "group_input",
+            "position": {
+                "x": 0,
+                "y": 0
+            },
+            "name": "A",
+            "datatype": "number",
+            "default_value": 1
+        },
+        "499dc033-83cd-4ebf-8367-3d130255443c": {
+            "id": "499dc033-83cd-4ebf-8367-3d130255443c",
+            "type": "group_input",
+            "position": {
+                "x": 0,
+                "y": 0
+            },
+            "name": "B",
+            "datatype": "boolean",
+            "default_value": false
+        }
+    }
+}

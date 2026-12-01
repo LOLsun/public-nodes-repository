@@ -1,4 +1,7 @@
 {
-    "import_test": "nodes/import_test.json",
-    "new_node": "nodes/new_node.json"
+    "import test": "nodes/import test.json",
+    "Math Test": "nodes/Math Test.json",
+    "unnamed": "nodes/unnamed.json",
+    "import test1": "nodes/import test1.json",
+    "New Node": "nodes/New Node.json"
 }
